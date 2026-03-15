@@ -203,34 +203,6 @@ A small **Node.js proxy server (`server.js`)** is used to fetch data from the AP
 
 ---
 
-# Demo
 
-Demo video (unlisted):
 
-```
-<YouTube video link>
-```
 
-Live application:
-
-```
-<Vercel deployment link>
-```
-
-Repository:
-
-```
-<GitHub repo link>
-```
-
----
-
-# Author
-
-Saikat Manna
-
-LinkedIn <Your LinkedIn URL>
-
-Wellfound <Your Wellfound URL>
-
-Resume <Resume link>
