@@ -1,0 +1,20 @@
+.app {
+  text-align: center;
+  padding: 40px;
+}
+
+.dashboard {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.filter {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.slider {
+  margin-bottom: 30px;
+}
